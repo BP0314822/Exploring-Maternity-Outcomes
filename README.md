@@ -7,7 +7,7 @@ The project aims to identify patterns and associations across levels of deprivat
 
 **Research Question**
 
-How does the level of deprivation relate to maternity characteristics and outcomes recorded in NHS hospitals in England during 2024-25?
+How is socioeconomic deprivation associated with maternity characteristics and outcomes in NHS hospitals in England in 2024-25?
 
 **Areas of Investigation**
 
