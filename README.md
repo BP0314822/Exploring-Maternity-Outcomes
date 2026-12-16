@@ -39,7 +39,18 @@ Exploratory analysis was used to investigate patterns in maternal age, delivery 
 
 **3. Statistical Analysis**
 
-Statistical techniques were applied to examine associations between deprivation and selected maternity measures, supporting interpretation of the observed patterns.
+Statistical analysis was undertaken to investigate relationships between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes.
+
+The analysis included:
+
+- **Spearman's rank correlation:** Used to examine the strength and direction of monotonic relationships between IMD decile and selected maternity measures.
+- **Linear regression:** Used to explore linear associations between deprivation decile and recorded complication rates, including assessment of model fit using R² and examination of residuals.
+- **Comparative modelling:** Separate regression models were developed using deprivation decile and the proportion of maternities aged 30–39 to explore how each variable related to recorded complication burden.
+- **Correlation analysis:** Relationships between multiple maternity measures were examined to identify patterns of association and potential confounding.
+
+These techniques provided additional insight into the observed patterns while highlighting the limitations of analysing aggregated data.
+
+The models were exploratory and were not intended to predict individual maternity outcomes or establish causal relationships.
 
 **4. Data Visualisation**
 
