@@ -387,3 +387,48 @@ Several opportunities exist to extend this investigation:
 5. **Data quality and measurement:** Investigate how clinical coding practices, missing information and differences in recording affect the interpretation of maternity outcomes.
 
 These extensions could provide a more detailed understanding of the relationships identified while addressing some of the limitations of the current aggregated analysis.
+
+## Technical Implementation and Project Resources
+
+### Technologies Used
+
+The analysis was conducted using Python in JupyterLab, with the following libraries:
+
+- **pandas:** Data extraction, cleaning, transformation and integration.
+- **NumPy:** Numerical operations and calculations.
+- **Matplotlib:** Data visualisation and statistical plots.
+- **Seaborn:** Correlation heatmaps and exploratory visualisations.
+- **SciPy:** Statistical analysis, including Spearman correlation and linear regression.
+
+### Data Source
+
+This project uses publicly available data published by NHS England as part of the NHS Maternity Statistics, England 2024–25 publication.
+
+The analysis focuses on Hospital Episode Statistics (HES), examining maternal characteristics, delivery methods, socioeconomic deprivation and recorded maternity outcomes.
+
+**Official Publication**
+
+[NHS Maternity Statistics, 2024–25 – NHS England](https://digital.nhs.uk/data-and-information/publications/statistical/nhs-maternity-statistics/2024-25)
+
+**Source Dataset**
+
+[Download the NHS Maternity Statistics 2024–25 HES National Tables (Excel)](https://files.digital.nhs.uk/A2/93F997/hosp-epis-stat-mat-hesnational-2024-25.xlsx)
+
+The published Excel workbook was processed using Python and pandas to prepare structured datasets for exploratory and statistical analysis.
+
+All findings relate to the 2024–25 reporting period.
+
+### Reproducibility
+
+The investigation followed a structured Python-based workflow:
+
+1. Extract relevant data from the published NHS Excel workbooks.
+2. Clean and standardise data types and deprivation categories.
+3. Validate totals, check data quality and reconcile related measures.
+4. Combine datasets using IMD decile as a common analytical key.
+5. Calculate proportions and recorded-event measures using the appropriate denominators.
+6. Perform exploratory analysis, Spearman correlation and linear regression.
+7. Generate visualisations and interpret the results within the limitations of aggregated data.
+
+The methodology, analytical results and selected visualisations are documented throughout this case study.
+
