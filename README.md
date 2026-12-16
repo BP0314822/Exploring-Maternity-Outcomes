@@ -32,3 +32,6 @@ Statistical techniques were applied to examine associations between deprivation 
 
 Charts were developed using Python to communicate differences across deprivation deciles, highlight patterns and compare selected maternity characteristics and outcomes.
 
+![Maternal Age Profile by IMD Decile](images/maternal age profile by IMD Decile.png)
+
+*Figure 1: Distribution of maternal age groups across deprivation deciles in England, 2024–25. IMD 1 represents the most deprived areas and IMD 10 the least deprived.*
