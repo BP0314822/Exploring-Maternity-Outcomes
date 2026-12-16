@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # UK Maternity Analysis
 ## Exploring Deprivation and Maternity Outcomes in England
 ## Project Overview
@@ -337,6 +340,8 @@ The following figures illustrate the observed complication burden across depriva
 *Figure 6: Linear regression showing recorded birth-complication codes per 1,000 births across IMD deciles.*
 
 ![Delivery complication regression](images/delivery_complications_regression.png)
+
+*Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
 
 ## Discussion and Limitations
 
