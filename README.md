@@ -165,3 +165,47 @@ The observed associations should therefore not be interpreted as evidence that s
 ![Recorded birth and delivery complication burden by IMD decile](images/recorded_complication_burden.png)
 
 *Figure 3: Recorded birth and delivery complication codes per 1,000 births or deliveries across deprivation deciles in England, 2024–25. Spearman's rank correlation coefficients indicate strong negative associations across the ten aggregated deprivation groups.*
+
+### 4. Miscarriage and Ectopic Pregnancy
+
+The analysis also examined recorded miscarriage and ectopic pregnancy hospital episodes across socioeconomic deprivation deciles.
+
+These measures were investigated to explore whether different pregnancy-related outcomes demonstrated similar patterns across the deprivation gradient.
+
+**Recorded Miscarriages**
+
+Recorded miscarriage episodes decreased from approximately 86 per 1,000 deliveries in the most deprived decile (IMD 1) to 58 per 1,000 deliveries in the least deprived decile (IMD 10).
+
+The largest reductions occurred among the more deprived groups, with the ratio becoming relatively stable towards the least deprived deciles.
+
+**Recorded Ectopic Pregnancies**
+
+Recorded ectopic pregnancy episodes showed a less consistent relationship with deprivation.
+
+The ratio fluctuated between approximately 21 and 27 recorded episodes per 1,000 deliveries across the ten deciles, without the same pronounced gradient observed for miscarriage.
+
+**Interpretation**
+
+These findings demonstrate that different recorded pregnancy-related outcomes exhibit different patterns across socioeconomic deprivation groups.
+
+The miscarriage-to-delivery ratio shows a clear downward pattern, while the ectopic-pregnancy-to-delivery ratio varies less consistently.
+
+However, differences in clinical presentation, healthcare access, recording practices and population characteristics may influence these patterns.
+
+The findings should not be interpreted as establishing individual pregnancy risks or causal relationships with deprivation.
+
+**Important Note on Measurement**
+
+The measures represent recorded hospital episodes resulting in a stay per 1,000 delivery episodes.
+
+NHS England notes that miscarriages and ectopic pregnancies are not included in the total delivery episodes used as the denominator.
+
+Consequently, these measures represent ratios rather than conventional incidence rates.
+
+They should not be interpreted as the proportion of pregnancies ending in miscarriage or ectopic pregnancy.
+
+The analysis therefore examines how recorded hospital episodes for these outcomes vary relative to delivery activity across deprivation groups.
+
+![Recorded miscarriages and ectopic pregnancies by deprivation decile](images/miscarriage_ectopic_deprivation.png)
+
+*Figure 4: Recorded miscarriage and ectopic pregnancy hospital episodes per 1,000 deliveries across deprivation deciles in England, 2024–25. These measures represent ratios rather than conventional incidence rates.*
