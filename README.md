@@ -12,7 +12,21 @@ The project combines data engineering, exploratory data analysis, statistical te
 
 The project uses publicly available data from NHS England's NHS Maternity Statistics 2024-25: Hospital Episode Statistics.
 
-### Methodology
+## Understanding Socioeconomic Deprivation
+
+Socioeconomic deprivation is measured using the Index of Multiple Deprivation (IMD), which ranks small geographical areas in England according to several dimensions of deprivation, including income, employment, education, health, crime, housing and the living environment.
+
+For this analysis, deprivation is represented using ten groups known as IMD deciles:
+
+- **IMD 1:** The 10% most deprived areas in England.
+- **IMD 10:** The 10% least deprived areas in England.
+- **IMD 2–9:** The groups between these two extremes, ordered from more deprived to less deprived.
+
+Comparing maternity characteristics and outcomes across these deciles allows patterns to be examined across the socioeconomic gradient, rather than simply comparing the most and least deprived groups.
+
+Importantly, IMD is an area-level measure. It describes the relative deprivation of the area associated with a maternity record, rather than the individual socioeconomic circumstances of the person receiving maternity care.
+
+## Methodology
 
 The investigation was conducted using Python in JupyterLab, following a structured data science workflow.
 
@@ -81,20 +95,6 @@ Visualisations were used throughout the investigation to identify patterns, inve
 Where appropriate, statistical measures were incorporated into charts to provide additional context.
 
 The visualisations support interpretation of the aggregated data but do not independently establish causal relationships.
-
-## Understanding Socioeconomic Deprivation
-
-Socioeconomic deprivation is measured using the Index of Multiple Deprivation (IMD), which ranks small geographical areas in England according to several dimensions of deprivation, including income, employment, education, health, crime, housing and the living environment.
-
-For this analysis, deprivation is represented using ten groups known as IMD deciles:
-
-- **IMD 1:** The 10% most deprived areas in England.
-- **IMD 10:** The 10% least deprived areas in England.
-- **IMD 2–9:** The groups between these two extremes, ordered from more deprived to less deprived.
-
-Comparing maternity characteristics and outcomes across these deciles allows patterns to be examined across the socioeconomic gradient, rather than simply comparing the most and least deprived groups.
-
-Importantly, IMD is an area-level measure. It describes the relative deprivation of the area associated with a maternity record, rather than the individual socioeconomic circumstances of the person receiving maternity care.
 
 ## Key Findings
 
