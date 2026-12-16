@@ -292,3 +292,15 @@ Furthermore, IMD decile and the proportion of maternities aged 30–39 were them
 The separate regression models therefore cannot establish the independent contributions of deprivation and maternal age.
 
 The results should be interpreted as exploratory associations rather than evidence of causation or individual-level risk.
+
+#### Regression Visualisations
+
+The following figures illustrate the observed complication burden across deprivation deciles alongside the fitted linear regression models.
+
+![Birth complication regression](images/birth_complications_regression.png)
+
+*Figure 6: Linear regression showing recorded birth-complication codes per 1,000 births across IMD deciles.*
+
+![Delivery complication regression](images/delivery_complications_regression.png)
+
+*Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
