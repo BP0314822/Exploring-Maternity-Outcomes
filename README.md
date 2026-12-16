@@ -354,3 +354,36 @@ Because these pregnancy-related episodes are excluded from the delivery denomina
 They should not be interpreted as estimates of individual pregnancy risk.
 
 *Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
+
+## Conclusion
+
+This investigation explored associations between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes in England during 2024–25.
+
+The analysis identified several patterns across deprivation deciles:
+
+- Maternal age profiles differed substantially, with a higher proportion of maternities aged 30–39 in less deprived groups.
+- Delivery methods varied across deprivation groups, particularly elective and emergency/other caesarean deliveries.
+- Recorded birth and delivery complication burden generally decreased from the most deprived to the least deprived deciles.
+- Recorded miscarriage episodes relative to delivery activity showed a clearer deprivation gradient than ectopic pregnancy episodes.
+
+Spearman correlation and exploratory linear regression provided further evidence of strong associations across the ten aggregated deprivation groups.
+
+However, maternal age, delivery methods and deprivation were themselves strongly associated, making it difficult to distinguish their independent relationships with recorded outcomes.
+
+**The central conclusion is that socioeconomic deprivation is associated with differences in recorded maternity characteristics and outcomes, but the aggregated data cannot establish causation or individual-level risk.**
+
+## Future Research
+
+Several opportunities exist to extend this investigation:
+
+1. **More detailed data:** Analyse individual-level or more granular maternity data, where appropriately available, to investigate variation within deprivation groups.
+
+2. **Multivariable analysis:** Explore models that account for maternal age, clinical characteristics and other potential confounding factors, subject to data availability and model suitability.
+
+3. **Longitudinal analysis:** Incorporate maternity statistics from additional reporting years to investigate whether the observed patterns persist over time.
+
+4. **Geographical analysis:** Explore regional variation alongside deprivation to identify whether associations differ across England.
+
+5. **Data quality and measurement:** Investigate how clinical coding practices, missing information and differences in recording affect the interpretation of maternity outcomes.
+
+These extensions could provide a more detailed understanding of the relationships identified while addressing some of the limitations of the current aggregated analysis.
