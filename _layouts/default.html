@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>{{ site.title }}</title>
+
+  <style>
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #F5F7FA;
+      color: #333333;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    /* HEADER */
+
+    header {
+      background: #183153;
+      color: white;
+      padding: 45px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      color: white;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: 12px auto 0;
+      font-size: 17px;
+      color: #E1EAF2;
+    }
+
+    /* NAVIGATION */
+
+    nav {
+      background: white;
+      border-bottom: 1px solid #E0E5EB;
+      padding: 16px 20px;
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 5px 15px;
+      color: #183153;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #087E8B;
+      text-decoration: underline;
+    }
+
+    /* MAIN CONTENT */
+
+    main {
+      max-width: 1100px;
+      margin: 35px auto;
+      padding: 45px 60px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    }
+
+    /* HEADINGS */
+
+    h1, h2, h3, h4 {
+      color: #183153;
+      line-height: 1.35;
+    }
+
+    main h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    main h2 {
+      font-size: 26px;
+      margin-top: 55px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #087E8B;
+    }
+
+    main h3 {
+      font-size: 21px;
+      margin-top: 40px;
+    }
+
+    main h4 {
+      font-size: 18px;
+      margin-top: 25px;
+    }
+
+    /* TEXT */
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    main a {
+      color: #087E8B;
+    }
+
+    main a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      padding-left: 25px;
+      margin-bottom: 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* CHARTS */
+
+    main img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 30px auto 15px;
+      border-radius: 5px;
+    }
+
+    /* FIGURE CAPTIONS */
+
+    main p:has(> em:only-child) {
+      text-align: center;
+      color: #666666;
+      font-size: 14px;
+      margin-bottom: 35px;
+    }
+
+    /* TABLES */
+
+    main table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 15px;
+    }
+
+    main th {
+      background: #183153;
+      color: white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    main td {
+      padding: 12px;
+      border-bottom: 1px solid #E0E5EB;
+    }
+
+    main tr:nth-child(even) {
+      background: #F5F7FA;
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777777;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #087E8B;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 768px) {
+
+      header {
+        padding: 30px 18px;
+      }
+
+      header h1 {
+        font-size: 27px;
+      }
+
+      nav a {
+        margin: 6px 8px;
+        font-size: 13px;
+      }
+
+      main {
+        margin: 15px;
+        padding: 25px 20px;
+      }
+
+      main h1 {
+        font-size: 26px;
+      }
+
+      main h2 {
+        font-size: 23px;
+      }
+
+      main h3 {
+        font-size: 19px;
+      }
+
+      main table {
+        display: block;
+        overflow-x: auto;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </header>
+
+  <nav>
+    <a href="#project-overview">Overview</a>
+    <a href="#methodology">Methodology</a>
+    <a href="#key-findings">Key Findings</a>
+    <a href="#statistical-analysis">Statistical Analysis</a>
+    <a href="#discussion-and-limitations">Discussion</a>
+    <a href="#conclusion">Conclusion</a>
+  </nav>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <p>
+      UK Maternity Analysis | NHS Maternity Statistics 2024–25
+    </p>
+
+    <p>
+      <a href="https://github.com/BP0314822/Exploring-Maternity-Outcomes">
+        View GitHub Repository
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html>
