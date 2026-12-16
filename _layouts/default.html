@@ -15,6 +15,7 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 100px;
     }
 
     body {
@@ -29,14 +30,12 @@
     /* HEADER */
 
     header {
-  background: #183153;
-  color: white;
-  padding: 20px 24px;
-  text-align: center;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
+      background: #183153;
+      color: white;
+      padding: 20px 24px;
+      text-align: center;
+      position: relative;
+    }
 
     header h1 {
       margin: 0;
@@ -54,14 +53,17 @@
     /* NAVIGATION */
 
     nav {
-  background: white;
-  border-bottom: 1px solid #E0E5EB;
-  padding: 12px 20px;
-  text-align: center;
-  position: sticky;
-  top: 100px;
-  z-index: 999;
-}
+      background: white;
+      border-bottom: 1px solid #E0E5EB;
+      padding: 12px 20px;
+      text-align: center;
+
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
 
     nav a {
       display: inline-block;
@@ -80,14 +82,14 @@
     /* MAIN CONTENT */
 
     main {
-  width: 92%;
-  max-width: 1350px;
-  margin: 35px auto;
-  padding: 45px 60px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 3px 15px rgba(0,0,0,0.05);
-}
+      width: 92%;
+      max-width: 1350px;
+      margin: 35px auto;
+      padding: 45px 60px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    }
 
     /* HEADINGS */
 
@@ -210,13 +212,22 @@
         font-size: 27px;
       }
 
+      header p {
+        font-size: 15px;
+      }
+
+      nav {
+        padding: 10px;
+      }
+
       nav a {
         margin: 6px 8px;
         font-size: 13px;
       }
 
       main {
-        margin: 15px;
+        width: calc(100% - 30px);
+        margin: 15px auto;
         padding: 25px 20px;
       }
 
@@ -274,6 +285,22 @@
       </a>
     </p>
   </footer>
+
+  <script>
+    function updateScrollOffset() {
+      const nav = document.querySelector("nav");
+
+      if (nav) {
+        const navHeight = nav.offsetHeight;
+        document.documentElement.style.scrollPaddingTop =
+          (navHeight + 20) + "px";
+      }
+    }
+
+    window.addEventListener("load", updateScrollOffset);
+    window.addEventListener("resize", updateScrollOffset);
+
+  </script>
 
 </body>
 </html>
