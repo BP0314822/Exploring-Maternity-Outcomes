@@ -18,7 +18,20 @@ The investigation was conducted using Python in JupyterLab, following a structur
 
 **1. Data Preparation and Engineering**
 
-Publicly available NHS maternity datasets were extracted, cleaned and transformed into analysis-ready datasets. This included validating data quality, preparing numerical measures and organising data for comparisons across deprivation deciles.
+The original NHS maternity data was provided in Excel workbooks containing multiple worksheets, complex table structures and overlapping categories.
+
+Python and pandas were used to extract, clean and transform the relevant data into structured datasets suitable for analysis.
+
+Key preparation activities included:
+
+- **Data extraction:** Identifying relevant worksheets and extracting the required records and variables.
+- **Data type conversion:** Converting numerical values stored as text into appropriate numeric formats, including removing thousands separators.
+- **Data quality validation:** Checking for missing values, duplicate records and inconsistencies between related measures.
+- **Reconciliation:** Validating that component delivery categories, including elective and emergency caesareans, reconciled with their reported totals.
+- **Data integration:** Combining five independently prepared NHS tables using a common deprivation-decile key, with one-to-one join validation to prevent duplicate records.
+- **Feature engineering:** Converting raw counts into proportions and rates to support meaningful comparisons across deprivation groups with different population sizes.
+
+The resulting analysis-ready datasets were validated before being used for exploratory and statistical analysis.
 
 **2. Exploratory Data Analysis**
 
