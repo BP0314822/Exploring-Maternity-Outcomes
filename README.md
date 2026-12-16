@@ -99,10 +99,10 @@ The analysis examines four aspects of maternity characteristics and recorded out
 
 1. **Maternal age profiles:** How the distribution of maternal age varies across deprivation groups.
 2. **Methods of delivery:** Differences in spontaneous, instrumental, elective caesarean and emergency/other caesarean deliveries.
-3. **Recorded birth and delivery complications:** Patterns in recorded complication burden relative to birth and delivery activity.
-4. **Miscarriage and ectopic pregnancy:** Patterns in recorded hospital episodes relative to delivery activity across deprivation groups.
+3. **Recorded birth and delivery complications:** Patterns in recorded complications relative to birth and delivery activity.
+4. **Miscarriage and ectopic pregnancy:** Patterns in recorded hospital episodes relative to delivery activity.
 
-The following findings highlight differences across the deprivation gradient, supported by visualisations and statistical analysis of NHS maternity data for England in 2024–25.
+The following findings highlight differences across the deprivation gradient, supported by visualisations and statistical analysis of the data.
 
 ### 1. Maternal Age and Deprivation
 
@@ -127,7 +127,7 @@ The findings indicate that younger maternities were proportionally more common i
 
 Maternal age is an important consideration when interpreting the wider analysis because differences in age composition may be associated with variation in delivery methods and recorded complications.
 
-However, these aggregated data cannot establish whether deprivation independently influences maternal age or subsequent maternity outcomes.
+However, the aggregated data cannot establish whether deprivation independently influences maternal age or subsequent maternity outcomes.
 
 ![Maternal age distribution across deprivation deciles](images/maternal_age_deprivation.png)
 
@@ -166,9 +166,9 @@ The aggregated analysis cannot establish whether socioeconomic deprivation indep
 
 ### 3. Recorded Maternity Complications and Deprivation
 
-Recorded birth and delivery complication burden was examined to investigate whether patterns differed across socioeconomic deprivation groups.
+Recorded birth and delivery complications was examined to investigate whether patterns differed across socioeconomic deprivation groups.
 
-Complication burden was measured using recorded complication codes per 1,000 births or deliveries, allowing comparisons between groups with different activity volumes.
+Complications was measured using recorded complication codes per 1,000 births or deliveries, allowing comparisons between groups with different activity volumes.
 
 Figure 3 presents both measures across the ten IMD deciles.
 
@@ -191,6 +191,16 @@ However, the measures represent recorded complication codes rather than the numb
 Differences in maternal characteristics, clinical complexity and coding practices may also contribute to the observed patterns.
 
 The analysis therefore cannot establish whether socioeconomic deprivation independently contributes to maternity complications or determine individual-level complication risk.
+
+**Measurement Considerations**
+
+NHS England notes that multiple complications may be recorded against a single birth or delivery episode, while other episodes may have no recorded complications.
+
+Consequently, the summed complication counts per 1,000 episodes can exceed 1,000 and should not be interpreted as the proportion of births or deliveries experiencing complications.
+
+Additionally, delivery complication records may include conditions originating earlier in pregnancy if they remain relevant to care during the delivery episode.
+
+These measures therefore describe recorded complication burden relative to birth or delivery activity, rather than individual-level complication risk.
 
 ![Recorded maternity complication burden across deprivation deciles](images/recorded_complication_burden.png)
 
@@ -365,6 +375,8 @@ The complication measures represent recorded complication codes relative to birt
 Multiple complication codes may be recorded for a single episode, meaning these measures should not be interpreted as the proportion of patients experiencing complications.
 
 Differences in clinical coding and recording practices may also influence the observed patterns.
+
+Additionally, NHS England notes that conditions originating earlier in pregnancy may be recorded during a delivery episode if they remain relevant to the patient's care. Consequently, the delivery complication measure should not be interpreted as representing only complications arising during childbirth.
 
 ### Statistical Limitations
 
