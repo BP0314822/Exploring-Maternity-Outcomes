@@ -100,9 +100,9 @@ The analysis examines four aspects of maternity characteristics and recorded out
 1. **Maternal age profiles:** How the distribution of maternal age varies across deprivation groups.
 2. **Methods of delivery:** Differences in spontaneous, instrumental, elective caesarean and emergency/other caesarean deliveries.
 3. **Recorded birth and delivery complications:** Patterns in recorded complication burden relative to birth and delivery activity.
-4. **Miscarriage and ectopic pregnancy:** Patterns in recorded hospital episodes for miscarriage and ectopic pregnancy relative to delivery activity across deprivation groups.
+4. **Miscarriage and ectopic pregnancy:** Patterns in recorded hospital episodes relative to delivery activity across deprivation groups.
 
-The following visualisations illustrate the patterns identified in NHS maternity data for England in 2024–25, highlighting both consistent deprivation gradients and differences between individual measures.
+The following findings highlight differences across the deprivation gradient, supported by visualisations and statistical analysis of NHS maternity data for England in 2024–25.
 
 ### 1. Maternal Age and Deprivation
 
@@ -110,87 +110,120 @@ Maternal age was examined to understand how the age profile of maternities varie
 
 Figure 1 presents the proportion of maternities within four age categories across all ten IMD deciles.
 
-![Maternal Age Profile by IMD Decile](images/maternal_age_deprivation.png)
+**Key Findings**
+
+The analysis identified substantial differences in maternal age distributions across deprivation groups.
+
+- **Ages 20–29:** The proportion decreased from 48.75% in the most deprived decile (IMD 1) to 23.27% in the least deprived decile (IMD 10).
+- **Ages 30–39:** The proportion increased from 43.08% in IMD 1 to 70.03% in IMD 10, showing a consistent upward pattern across deprivation deciles.
+- **Under 20:** The proportion decreased from 4.46% in IMD 1 to 0.82% in IMD 10.
+- **Ages 40+:** A smaller increase was observed, from 3.71% in IMD 1 to 5.88% in IMD 10.
+
+The most pronounced difference was between the 20–29 and 30–39 age groups, which displayed contrasting patterns across deprivation deciles.
+
+**Interpretation**
+
+The findings indicate that younger maternities were proportionally more common in the most deprived areas, while maternities aged 30–39 were more prevalent in the least deprived areas.
+
+Maternal age is an important consideration when interpreting the wider analysis because differences in age composition may be associated with variation in delivery methods and recorded complications.
+
+However, these aggregated data cannot establish whether deprivation independently influences maternal age or subsequent maternity outcomes.
+
+![Maternal age distribution across deprivation deciles](images/maternal_age_deprivation.png)
 
 *Figure 1: Distribution of maternal age groups across deprivation deciles in England, 2024–25. IMD 1 represents the most deprived areas and IMD 10 the least deprived.*
 
+
 ### 2. Delivery Methods and Deprivation
 
-The analysis identified differences in the distribution of delivery methods across socioeconomic deprivation deciles.
+Delivery methods were examined to investigate how the distribution of spontaneous, instrumental and caesarean deliveries varies across socioeconomic deprivation groups.
 
-Elective caesarean deliveries increased from approximately 17% in the most deprived decile (IMD 1) to 23.5% in the least deprived decile (IMD 10).
+Figure 2 compares the proportions of four delivery categories across all ten IMD deciles.
 
-Conversely, emergency/other caesarean deliveries generally decreased across deprivation deciles, from approximately 25.5% to 22%.
+**Key Findings**
 
-Spontaneous deliveries also showed a modest overall decrease, while instrumental deliveries increased slightly.
+The analysis identified differences in the distribution of delivery methods across deprivation groups.
 
-These patterns suggest that the distribution of delivery methods differs across deprivation groups. However, factors such as maternal age, clinical circumstances and healthcare provision may contribute to the observed differences.
+- **Elective caesarean:** Increased from approximately 17% in IMD 1 to 23.5% in IMD 10.
+- **Emergency/other caesarean:** Generally decreased from approximately 25.5% in IMD 1 to 22% in IMD 10.
+- **Spontaneous delivery:** Showed a modest overall decrease across deprivation deciles.
+- **Instrumental delivery:** Increased slightly towards the least deprived groups.
 
-The aggregated data cannot establish whether socioeconomic deprivation independently influences delivery method.
+The most notable finding was the contrasting pattern between elective and emergency/other caesarean deliveries.
+
+**Interpretation**
+
+The results indicate that the distribution of delivery methods differs across deprivation groups, particularly for caesarean deliveries.
+
+However, maternal age, clinical circumstances, healthcare provision and other factors may contribute to these differences.
+
+The aggregated analysis cannot establish whether socioeconomic deprivation independently influences delivery method.
 
 ![Delivery methods across deprivation deciles](images/delivery_method_deprivation.png)
 
 *Figure 2: Distribution of delivery methods across deprivation deciles in England, 2024–25. IMD 1 represents the most deprived areas and IMD 10 the least deprived.*
 
+
 ### 3. Recorded Maternity Complications and Deprivation
 
-The analysis examined whether recorded birth and delivery complication burden varied across socioeconomic deprivation deciles.
+Recorded birth and delivery complication burden was examined to investigate whether patterns differed across socioeconomic deprivation groups.
 
-Complication burden was measured using the number of recorded complication codes per 1,000 births or deliveries, allowing comparisons between deprivation groups with different activity volumes.
+Complication burden was measured using recorded complication codes per 1,000 births or deliveries, allowing comparisons between groups with different activity volumes.
 
-Both measures showed a decreasing pattern from the most deprived to the least deprived deciles.
+Figure 3 presents both measures across the ten IMD deciles.
 
-**Birth Complications**
+**Key Findings**
 
-Recorded birth complication codes decreased from approximately 1,036 per 1,000 births in IMD 1 to 933 per 1,000 births in IMD 10.
+Both recorded complication measures showed a decreasing pattern from the most deprived to the least deprived groups.
 
-Spearman's rank correlation coefficient (ρ = -0.976) indicated a strong negative monotonic association between deprivation decile and recorded birth complication burden.
+- **Birth complications:** Recorded complication codes decreased from approximately 1,036 per 1,000 births in IMD 1 to 933 per 1,000 births in IMD 10. Spearman's rank correlation indicated a strong negative monotonic association (ρ = -0.976).
 
-**Delivery Complications**
+- **Delivery complications:** Recorded complication codes decreased from approximately 3,292 per 1,000 deliveries in IMD 1 to 3,075 per 1,000 deliveries in IMD 10. Spearman's rank correlation similarly indicated a strong negative monotonic association (ρ = -0.988).
 
-Recorded delivery complication codes decreased from approximately 3,292 per 1,000 deliveries in IMD 1 to 3,075 per 1,000 deliveries in IMD 10.
-
-Spearman's rank correlation coefficient (ρ = -0.988) similarly indicated a strong negative monotonic association across deprivation deciles.
-
-These findings demonstrate consistent differences in recorded complication burden across deprivation groups.
-
-However, complication codes do not represent individual patients experiencing complications, and multiple codes may be recorded for a single birth or delivery.
-
-Furthermore, the analysis uses aggregated data and does not account for potential confounding factors such as maternal age, clinical complexity or differences in coding practices.
-
-The observed associations should therefore not be interpreted as evidence that socioeconomic deprivation directly causes maternity complications.
-
-![Recorded birth and delivery complication burden by IMD decile](images/recorded_complication_burden.png)
-
-*Figure 3: Recorded birth and delivery complication codes per 1,000 births or deliveries across deprivation deciles in England, 2024–25. Spearman's rank correlation coefficients indicate strong negative associations across the ten aggregated deprivation groups.*
-
-### 4. Miscarriage and Ectopic Pregnancy
-
-The analysis also examined recorded miscarriage and ectopic pregnancy hospital episodes across socioeconomic deprivation deciles.
-
-These measures were investigated to explore whether different pregnancy-related outcomes demonstrated similar patterns across the deprivation gradient.
-
-**Recorded Miscarriages**
-
-Recorded miscarriage episodes decreased from approximately 86 per 1,000 deliveries in the most deprived decile (IMD 1) to 58 per 1,000 deliveries in the least deprived decile (IMD 10).
-
-The largest reductions occurred among the more deprived groups, with the ratio becoming relatively stable towards the least deprived deciles.
-
-**Recorded Ectopic Pregnancies**
-
-Recorded ectopic pregnancy episodes showed a less consistent relationship with deprivation.
-
-The ratio fluctuated between approximately 21 and 27 recorded episodes per 1,000 deliveries across the ten deciles, without the same pronounced gradient observed for miscarriage.
+These results demonstrate consistent deprivation gradients in recorded complication burden across the ten aggregated groups.
 
 **Interpretation**
 
-These findings demonstrate that different recorded pregnancy-related outcomes exhibit different patterns across socioeconomic deprivation groups.
+The findings indicate that recorded birth and delivery complication burden was generally higher in the more deprived groups.
 
-The miscarriage-to-delivery ratio shows a clear downward pattern, while the ectopic-pregnancy-to-delivery ratio varies less consistently.
+However, the measures represent recorded complication codes rather than the number of individual patients experiencing complications. Multiple codes may be associated with a single birth or delivery.
 
-However, differences in clinical presentation, healthcare access, recording practices and population characteristics may influence these patterns.
+Differences in maternal characteristics, clinical complexity and coding practices may also contribute to the observed patterns.
 
-The findings should not be interpreted as establishing individual pregnancy risks or causal relationships with deprivation.
+The analysis therefore cannot establish whether socioeconomic deprivation independently contributes to maternity complications or determine individual-level complication risk.
+
+![Recorded maternity complication burden across deprivation deciles](images/recorded_complication_burden.png)
+
+*Figure 3: Recorded birth and delivery complication codes per 1,000 births or deliveries across deprivation deciles in England, 2024–25. Spearman's rank correlation coefficients indicate strong negative associations across the ten aggregated deprivation groups.*
+
+
+### 4. Miscarriage and Ectopic Pregnancy
+
+Recorded miscarriage and ectopic pregnancy hospital episodes were examined to investigate whether these pregnancy-related measures demonstrated similar patterns across socioeconomic deprivation groups.
+
+Figure 4 compares recorded episodes relative to delivery activity across all ten IMD deciles.
+
+**Key Findings**
+
+The two measures showed different patterns across the deprivation gradient.
+
+- **Recorded miscarriages:** The ratio decreased from approximately 86 recorded episodes per 1,000 deliveries in IMD 1 to 58 per 1,000 deliveries in IMD 10. The largest reductions occurred among the more deprived groups, with the ratio becoming relatively stable towards the least deprived deciles.
+
+- **Recorded ectopic pregnancies:** The ratio fluctuated between approximately 21 and 27 recorded episodes per 1,000 deliveries across the ten deciles, without the same pronounced gradient observed for miscarriage.
+
+The contrast demonstrates that different recorded pregnancy-related measures do not necessarily follow the same deprivation pattern.
+
+**Interpretation**
+
+The miscarriage-to-delivery ratio showed a clear downward pattern across deprivation deciles, while the ectopic-pregnancy-to-delivery ratio varied less consistently.
+
+However, these findings reflect recorded hospital activity rather than the underlying incidence of miscarriage or ectopic pregnancy.
+
+Miscarriages occurring before clinical recognition, managed outside hospital or not generating a qualifying hospital episode may be absent from the dataset.
+
+Differences in healthcare access, clinical management and recording practices could therefore influence the observed patterns.
+
+The extent of under-recording, and whether it differs between deprivation groups, cannot be established from these data.
 
 **Important Note on Measurement**
 
@@ -200,11 +233,11 @@ NHS England notes that miscarriages and ectopic pregnancies are not included in 
 
 Consequently, these measures represent ratios rather than conventional incidence rates.
 
-They should not be interpreted as the proportion of pregnancies ending in miscarriage or ectopic pregnancy.
+They should not be interpreted as the proportion of pregnancies ending in miscarriage or ectopic pregnancy, or as estimates of individual pregnancy risk.
 
-The analysis therefore examines how recorded hospital episodes for these outcomes vary relative to delivery activity across deprivation groups.
+![Recorded miscarriage and ectopic pregnancy episodes across deprivation deciles](images/miscarriage_ectopic_deprivation.png)
 
-![Recorded miscarriages and ectopic pregnancies by deprivation decile](images/miscarriage_ectopic_deprivation.png)
+*Figure 4: Recorded miscarriage and ectopic pregnancy hospital episodes per 1,000 deliveries across deprivation deciles in England, 2024–25. These measures represent ratios rather than conventional incidence rates.*
 
 ## Statistical Analysis
 
