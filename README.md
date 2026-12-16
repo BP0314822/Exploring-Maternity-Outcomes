@@ -35,7 +35,19 @@ The resulting analysis-ready datasets were validated before being used for explo
 
 **2. Exploratory Data Analysis**
 
-Exploratory analysis was used to investigate patterns in maternal age, delivery methods and recorded maternity complications across socioeconomic deprivation groups.
+Exploratory data analysis (EDA) was undertaken to understand the structure, distribution and relationships within the prepared NHS maternity datasets.
+
+The analysis focused on:
+
+- **Maternal characteristics:** Comparing maternal age distributions across socioeconomic deprivation deciles.
+- **Delivery methods:** Examining differences in spontaneous, instrumental, elective caesarean and emergency/other caesarean deliveries.
+- **Recorded maternity outcomes:** Exploring birth and delivery complication burden, alongside recorded miscarriage and ectopic pregnancy measures.
+- **Deprivation gradients:** Identifying patterns, differences and potential outliers across all ten IMD deciles.
+- **Relationships between variables:** Investigating whether changes in maternal characteristics, particularly age, coincided with differences in recorded outcomes.
+
+Proportions and rates were used to support comparisons between deprivation groups with different activity volumes.
+
+The exploratory analysis informed the subsequent correlation and regression analyses, helping identify relationships that warranted further investigation.
 
 **3. Statistical Analysis**
 
@@ -54,7 +66,21 @@ The models were exploratory and were not intended to predict individual maternit
 
 **4. Data Visualisation**
 
-Charts were developed using Python to communicate differences across deprivation deciles, highlight patterns and compare selected maternity characteristics and outcomes.
+Data visualisations were developed using Python, primarily Matplotlib and Seaborn, to explore and communicate patterns within the NHS maternity datasets.
+
+Different visualisation techniques were selected according to the analytical purpose:
+
+- **Line charts:** Used to examine changes in maternal age distributions, delivery methods and recorded complication rates across deprivation deciles.
+- **Scatter plots:** Used to investigate relationships between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes.
+- **Regression plots:** Used to visualise linear relationships between deprivation decile and recorded complication burden, supporting interpretation of the statistical models.
+- **Correlation heatmaps:** Used to examine relationships between multiple variables and identify strongly associated measures.
+- **Comparative visualisations:** Used to compare maternity characteristics and outcomes across deprivation groups, including percentage differences between the most and least deprived deciles.
+
+Visualisations were used throughout the investigation to identify patterns, investigate relationships and communicate analytical findings.
+
+Where appropriate, statistical measures were incorporated into charts to provide additional context.
+
+The visualisations support interpretation of the aggregated data but do not independently establish causal relationships.
 
 ## Understanding Socioeconomic Deprivation
 
