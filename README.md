@@ -208,4 +208,34 @@ The analysis therefore examines how recorded hospital episodes for these outcome
 
 ![Recorded miscarriages and ectopic pregnancies by deprivation decile](images/miscarriage_ectopic_deprivation.png)
 
+## Statistical Analysis
+
+### Spearman Correlation Analysis
+
+Spearman's rank correlation was used to examine the strength and direction of associations between socioeconomic deprivation, maternal characteristics, delivery methods and recorded maternity complications.
+
+The original analysis examined 21 variables. A simplified correlation heatmap was subsequently developed using six variables selected to represent the key dimensions of the investigation and improve the clarity of the visualisation.
+
+images/correlation_heatmap.png
+
+*Figure 5: Spearman correlation heatmap showing associations between deprivation decile, maternal age, delivery methods and recorded complication burden.*
+
+### Interpretation
+
+The analysis identified several strong associations across deprivation deciles:
+
+- **Maternal age 30–39:** A perfect positive rank correlation with IMD decile (ρ = +1.00).
+- **Elective caesarean deliveries:** A perfect positive rank correlation with IMD decile (ρ = +1.00).
+- **Emergency/other caesarean deliveries:** A strong negative correlation with IMD decile (ρ = -0.92).
+- **Recorded birth complications:** A strong negative correlation with IMD decile (ρ = -0.98).
+- **Recorded delivery complications:** A strong negative correlation with IMD decile (ρ = -0.99).
+
+The perfect rank correlations indicate that maternal age 30–39, elective caesarean deliveries and IMD decile follow the same ordering across the ten deprivation groups. They do not indicate identical values or causal relationships.
+
+Importantly, maternal age and delivery methods are also strongly associated with recorded complication burden.
+
+This makes it difficult to distinguish the individual contributions of deprivation and maternal characteristics using the aggregated data alone.
+
+The correlations describe relationships across ten deprivation groups and should not be interpreted as evidence of individual-level associations or causation.
+
 *Figure 4: Recorded miscarriage and ectopic pregnancy hospital episodes per 1,000 deliveries across deprivation deciles in England, 2024–25. These measures represent ratios rather than conventional incidence rates.*
