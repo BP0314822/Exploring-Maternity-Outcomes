@@ -35,3 +35,21 @@ Charts were developed using Python to communicate differences across deprivation
 ![Maternal Age Profile by IMD Decile](images/maternal_age_deprivation.png)
 
 *Figure 1: Distribution of maternal age groups across deprivation deciles in England, 2024–25. IMD 1 represents the most deprived areas and IMD 10 the least deprived.*
+
+### 2. Delivery Methods and Deprivation
+
+The analysis identified differences in the distribution of delivery methods across socioeconomic deprivation deciles.
+
+Elective caesarean deliveries increased from approximately 17% in the most deprived decile (IMD 1) to 23.5% in the least deprived decile (IMD 10).
+
+Conversely, emergency/other caesarean deliveries generally decreased across deprivation deciles, from approximately 25.5% to 22%.
+
+Spontaneous deliveries also showed a modest overall decrease, while instrumental deliveries increased slightly.
+
+These patterns suggest that the distribution of delivery methods differs across deprivation groups. However, factors such as maternal age, clinical circumstances and healthcare provision may contribute to the observed differences.
+
+The aggregated data cannot establish whether socioeconomic deprivation independently influences delivery method.
+
+![Delivery methods across deprivation deciles](images/delivery_method_deprivation.png)
+
+*Figure 2: Distribution of delivery methods across deprivation deciles in England, 2024–25. IMD 1 represents the most deprived areas and IMD 10 the least deprived.*
