@@ -11,3 +11,24 @@ The project combines data engineering, exploratory data analysis, statistical te
 ## Data Source
 
 The project uses publicly available data from NHS England's NHS Maternity Statistics 2024-25: Hospital Episode Statistics.
+
+### Methodology
+
+The investigation was conducted using Python in JupyterLab, following a structured data science workflow.
+
+**1. Data Preparation and Engineering**
+
+Publicly available NHS maternity datasets were extracted, cleaned and transformed into analysis-ready datasets. This included validating data quality, preparing numerical measures and organising data for comparisons across deprivation deciles.
+
+**2. Exploratory Data Analysis**
+
+Exploratory analysis was used to investigate patterns in maternal age, delivery methods and recorded maternity complications across socioeconomic deprivation groups.
+
+**3. Statistical Analysis**
+
+Statistical techniques were applied to examine associations between deprivation and selected maternity measures, supporting interpretation of the observed patterns.
+
+**4. Data Visualisation**
+
+Charts were developed using Python to communicate differences across deprivation deciles, highlight patterns and compare selected maternity characteristics and outcomes.
+
