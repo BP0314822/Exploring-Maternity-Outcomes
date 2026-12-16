@@ -238,3 +238,57 @@ This makes it difficult to distinguish the individual contributions of deprivati
 The correlations describe relationships across ten deprivation groups and should not be interpreted as evidence of individual-level associations or causation.
 
 *Figure 4: Recorded miscarriage and ectopic pregnancy hospital episodes per 1,000 deliveries across deprivation deciles in England, 2024–25. These measures represent ratios rather than conventional incidence rates.*
+
+### Linear Regression and Model Evaluation
+
+Linear regression was used to investigate the relationship between socioeconomic deprivation, maternal age and recorded maternity complication burden.
+
+Four separate models were developed, comparing recorded birth and delivery complications against two explanatory variables:
+
+- IMD decile
+- The proportion of maternities aged 30–39
+
+The models were evaluated using regression coefficients, R², p-values and residual analysis.
+
+#### Regression Results
+
+| Outcome | Predictor | Slope | R² | p-value | Standard Error |
+|---|---|---:|---:|---:|---:|
+| Birth complications | IMD decile | -9.85 | 0.825 | 0.0003 | 1.60 |
+| Birth complications | Maternal age 30–39 | -360.34 | 0.868 | 0.0001 | 49.58 |
+| Delivery complications | IMD decile | -24.87 | 0.942 | <0.0001 | 2.18 |
+| Delivery complications | Maternal age 30–39 | -876.57 | 0.920 | <0.0001 | 91.22 |
+
+*The maternal-age slopes represent a change across the full 0–1 proportion scale. A 10-percentage-point increase corresponds to approximately 36 fewer recorded birth-complication codes or 88 fewer delivery-complication codes per 1,000.*
+
+#### Interpretation
+
+All four models identified negative linear associations between their respective predictors and recorded complication burden across the ten deprivation deciles.
+
+For recorded birth complications, the maternal-age model produced a slightly higher R² (0.868) than the IMD model (0.825).
+
+For recorded delivery complications, the IMD model produced a slightly higher R² (0.942) than the maternal-age model (0.920).
+
+These results indicate that both variables describe substantial variation in recorded complication burden across the aggregated deprivation groups.
+
+However, differences in model fit do not establish that either variable independently explains the observed outcomes.
+
+#### Model Evaluation
+
+Residual plots were examined to assess how well the linear models represented the observed relationships.
+
+The birth-complication models displayed some curvature in their residuals, suggesting that a straight-line relationship may not fully capture the observed pattern.
+
+The delivery-complication models also showed residual variation, particularly towards the extremes of the fitted values.
+
+Although the models produced relatively high R² values, these diagnostic findings suggest that the linear relationships should be interpreted cautiously.
+
+#### Limitations of the Regression Analysis
+
+The models were fitted using ten aggregated deprivation groups rather than individual maternity records.
+
+Furthermore, IMD decile and the proportion of maternities aged 30–39 were themselves strongly associated.
+
+The separate regression models therefore cannot establish the independent contributions of deprivation and maternal age.
+
+The results should be interpreted as exploratory associations rather than evidence of causation or individual-level risk.
