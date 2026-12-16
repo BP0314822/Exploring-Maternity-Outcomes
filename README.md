@@ -180,19 +180,11 @@ Both recorded complication measures showed a decreasing pattern from the most de
 
 - **Delivery complications:** Recorded complication codes decreased from approximately 3,292 per 1,000 deliveries in IMD 1 to 3,075 per 1,000 deliveries in IMD 10. Spearman's rank correlation similarly indicated a strong negative monotonic association (ρ = -0.988).
 
-These results demonstrate consistent deprivation gradients in recorded complication burden across the ten aggregated groups.
+These results demonstrate consistent deprivation gradients in recorded complications across the ten aggregated groups.
 
-**Interpretation**
+**Interpretation and Measurement Considerations**
 
 The findings indicate that recorded birth and delivery complication burden was generally higher in the more deprived groups.
-
-However, the measures represent recorded complication codes rather than the number of individual patients experiencing complications. Multiple codes may be associated with a single birth or delivery.
-
-Differences in maternal characteristics, clinical complexity and coding practices may also contribute to the observed patterns.
-
-The analysis therefore cannot establish whether socioeconomic deprivation independently contributes to maternity complications or determine individual-level complication risk.
-
-**Measurement Considerations**
 
 NHS England notes that multiple complications may be recorded against a single birth or delivery episode, while other episodes may have no recorded complications.
 
@@ -200,7 +192,11 @@ Consequently, the summed complication counts per 1,000 episodes can exceed 1,000
 
 Additionally, delivery complication records may include conditions originating earlier in pregnancy if they remain relevant to care during the delivery episode.
 
+Differences in maternal characteristics, clinical complexity and coding practices may also contribute to the observed patterns.
+
 These measures therefore describe recorded complication burden relative to birth or delivery activity, rather than individual-level complication risk.
+
+The aggregated analysis cannot establish whether socioeconomic deprivation independently contributes to maternity complications or determine causal relationships.
 
 ![Recorded maternity complication burden across deprivation deciles](images/recorded_complication_burden.png)
 
