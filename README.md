@@ -303,4 +303,54 @@ The following figures illustrate the observed complication burden across depriva
 
 ![Delivery complication regression](images/delivery_complications_regression.png)
 
+## Discussion and Limitations
+
+The analysis identified several consistent associations between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes in England during 2024–25.
+
+Maternal age distributions and delivery methods varied across deprivation deciles, while recorded birth and delivery complication burden generally decreased from the most deprived to the least deprived groups.
+
+Spearman correlation and exploratory linear regression supported these observed patterns. However, several methodological limitations must be considered when interpreting the findings.
+
+### Aggregated Data
+
+The analysis uses ten aggregated IMD deprivation groups rather than individual maternity records.
+
+Consequently, relationships observed between deprivation groups cannot be assumed to apply to individual patients. The findings are descriptive and exploratory rather than evidence of individual-level risk.
+
+### Potential Confounding Factors
+
+Maternal age, delivery methods and deprivation were strongly associated across the ten groups.
+
+In particular, the proportion of maternities aged 30–39 and IMD decile followed the same rank ordering.
+
+This makes it difficult to distinguish their independent relationships with recorded complications.
+
+Other potentially relevant factors, including clinical complexity, pre-existing health conditions and healthcare provision, were not controlled for in the analysis.
+
+### Interpretation of Recorded Complications
+
+The complication measures represent recorded complication codes relative to birth or delivery activity.
+
+Multiple complication codes may be recorded for a single episode, meaning these measures should not be interpreted as the proportion of patients experiencing complications.
+
+Differences in clinical coding and recording practices may also influence the observed patterns.
+
+### Statistical Limitations
+
+The correlation and regression analyses were based on ten aggregated observations.
+
+Although several relationships were statistically strong, the small number of groups limits the conclusions that can be drawn.
+
+Residual analysis also suggested that some relationships may not be adequately represented by simple linear models.
+
+The regression results should therefore be interpreted as exploratory descriptions of the observed patterns, rather than predictive models or evidence of causation.
+
+### Miscarriage and Ectopic Pregnancy Measures
+
+The recorded miscarriage and ectopic pregnancy measures use total deliveries as their denominator.
+
+Because these pregnancy-related episodes are excluded from the delivery denominator, the resulting figures represent ratios rather than conventional incidence rates.
+
+They should not be interpreted as estimates of individual pregnancy risk.
+
 *Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
