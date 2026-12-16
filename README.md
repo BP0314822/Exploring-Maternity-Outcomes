@@ -341,6 +341,8 @@ The following figures illustrate the observed complication burden across depriva
 
 ![Delivery complication regression](images/delivery_complications_regression.png)
 
+*Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
+
 ## Discussion and Limitations
 
 The analysis identified several consistent associations between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes in England during 2024–25.
