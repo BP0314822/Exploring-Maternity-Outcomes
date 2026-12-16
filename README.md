@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # UK Maternity Analysis
 ## Exploring Deprivation and Maternity Outcomes in England
 ## Project Overview
