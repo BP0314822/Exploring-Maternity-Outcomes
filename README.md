@@ -55,7 +55,7 @@ The analysis focused on:
 
 - **Maternal characteristics:** Comparing maternal age distributions across socioeconomic deprivation deciles.
 - **Delivery methods:** Examining differences in spontaneous, instrumental, elective caesarean and emergency/other caesarean deliveries.
-- **Recorded maternity outcomes:** Exploring birth and delivery complication burden, alongside recorded miscarriage and ectopic pregnancy measures.
+- **Recorded maternity outcomes:** Exploring birth and delivery complications, alongside recorded miscarriage and ectopic pregnancy measures.
 - **Deprivation gradients:** Identifying patterns, differences and potential outliers across all ten IMD deciles.
 - **Relationships between variables:** Investigating whether changes in maternal characteristics, particularly age, coincided with differences in recorded outcomes.
 
@@ -65,13 +65,13 @@ The exploratory analysis informed the subsequent correlation and regression anal
 
 **3. Statistical Analysis**
 
-Statistical analysis was undertaken to investigate relationships between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes.
+Statistical analysis was undertaken to investigate relationships between socioeconomic deprivation, maternal characteristics and maternity outcomes.
 
 The analysis included:
 
-- **Spearman's rank correlation:** Used to examine the strength and direction of monotonic relationships between IMD decile and selected maternity measures.
+- **Spearman's rank correlation:** Used to examine the strength and direction of relationships between IMD decile and selected maternity measures.
 - **Linear regression:** Used to explore linear associations between deprivation decile and recorded complication rates, including assessment of model fit using R² and examination of residuals.
-- **Comparative modelling:** Separate regression models were developed using deprivation decile and the proportion of maternities aged 30–39 to explore how each variable related to recorded complication burden.
+- **Comparative modelling:** Separate regression models were developed using deprivation decile and the proportion of maternities aged 30–39 to explore how each variable related to recorded complications.
 - **Correlation analysis:** Relationships between multiple maternity measures were examined to identify patterns of association and potential confounding.
 
 These techniques provided additional insight into the observed patterns while highlighting the limitations of analysing aggregated data.
@@ -88,23 +88,21 @@ Different visualisation techniques were selected according to the analytical pur
 - **Scatter plots:** Used to investigate relationships between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes.
 - **Regression plots:** Used to visualise linear relationships between deprivation decile and recorded complication burden, supporting interpretation of the statistical models.
 - **Correlation heatmaps:** Used to examine relationships between multiple variables and identify strongly associated measures.
-- **Comparative visualisations:** Used to compare maternity characteristics and outcomes across deprivation groups, including percentage differences between the most and least deprived deciles.
 
 Visualisations were used throughout the investigation to identify patterns, investigate relationships and communicate analytical findings.
-
-Where appropriate, statistical measures were incorporated into charts to provide additional context.
 
 The visualisations support interpretation of the aggregated data but do not independently establish causal relationships.
 
 ## Key Findings
 
-The analysis examines three aspects of maternity care across deprivation deciles:
+The analysis examines four aspects of maternity characteristics and recorded outcomes across socioeconomic deprivation deciles:
 
-1. Maternal age profiles
-2. Methods of delivery
-3. Recorded birth and delivery complications
+1. **Maternal age profiles:** How the distribution of maternal age varies across deprivation groups.
+2. **Methods of delivery:** Differences in spontaneous, instrumental, elective caesarean and emergency/other caesarean deliveries.
+3. **Recorded birth and delivery complications:** Patterns in recorded complication burden relative to birth and delivery activity.
+4. **Miscarriage and ectopic pregnancy:** Patterns in recorded hospital episodes for miscarriage and ectopic pregnancy relative to delivery activity across deprivation groups.
 
-The following visualisations illustrate the patterns identified in the NHS maternity data for England in 2024–25.
+The following visualisations illustrate the patterns identified in NHS maternity data for England in 2024–25, highlighting both consistent deprivation gradients and differences between individual measures.
 
 ### 1. Maternal Age and Deprivation
 
@@ -354,6 +352,20 @@ Because these pregnancy-related episodes are excluded from the delivery denomina
 They should not be interpreted as estimates of individual pregnancy risk.
 
 *Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
+
+### Potential Under-Recording of Pregnancy Loss
+
+The Hospital Episode Statistics data used in this analysis may not capture all miscarriages occurring in England.
+
+Pregnancy losses that occur before clinical recognition, are managed outside hospital, or do not generate a qualifying hospital episode may be absent from the dataset.
+
+Consequently, the recorded miscarriage figures may underestimate the total number of miscarriages occurring within the population.
+
+Differences in healthcare access, clinical management and hospital recording practices could also influence how frequently miscarriages are represented across deprivation groups.
+
+The observed deprivation gradient therefore reflects recorded hospital activity relative to deliveries, rather than the underlying incidence of miscarriage.
+
+The extent of under-recording, and whether it varies systematically by deprivation, cannot be established from these aggregated data.
 
 ## Conclusion
 
