@@ -216,8 +216,7 @@ Spearman's rank correlation was used to examine the strength and direction of as
 
 The original analysis examined 21 variables. A simplified correlation heatmap was subsequently developed using six variables selected to represent the key dimensions of the investigation and improve the clarity of the visualisation.
 
-images/correlation_heatmap.png
-
+![Spearman correlation heatmap](images/correlation_heatmap.png)
 *Figure 5: Spearman correlation heatmap showing associations between deprivation decile, maternal age, delivery methods and recorded complication burden.*
 
 ### Interpretation
