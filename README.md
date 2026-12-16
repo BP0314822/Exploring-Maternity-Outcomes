@@ -184,7 +184,7 @@ These results demonstrate consistent deprivation gradients in recorded complicat
 
 **Interpretation and Measurement Considerations**
 
-The findings indicate that recorded birth and delivery complication burden was generally higher in the more deprived groups.
+The findings indicate that recorded birth and delivery complications were generally higher in the more deprived groups.
 
 NHS England notes that multiple complications may be recorded against a single birth or delivery episode, while other episodes may have no recorded complications.
 
@@ -194,7 +194,7 @@ Additionally, delivery complication records may include conditions originating e
 
 Differences in maternal characteristics, clinical complexity and coding practices may also contribute to the observed patterns.
 
-These measures therefore describe recorded complication burden relative to birth or delivery activity, rather than individual-level complication risk.
+These measures therefore describe recorded complications relative to birth or delivery activity, rather than individual-level complication risk.
 
 The aggregated analysis cannot establish whether socioeconomic deprivation independently contributes to maternity complications or determine causal relationships.
 
@@ -251,7 +251,7 @@ They should not be interpreted as the proportion of pregnancies ending in miscar
 
 Spearman's rank correlation was used to examine the strength and direction of associations between socioeconomic deprivation, maternal characteristics, delivery methods and recorded maternity complications.
 
-The original analysis examined 21 variables. A simplified correlation heatmap was subsequently developed using six variables selected to represent the key dimensions of the investigation and improve the clarity of the visualisation.
+The original analysis examined 21 variables. A simplified correlation heatmap was subsequently developed using six variables selected to represent the key dimensions of the investigation and improve the clarity of the visualisation (Figure 5).
 
 ![Spearman correlation heatmap](images/correlation_heatmap.png)
 *Figure 5: Spearman correlation heatmap showing associations between deprivation decile, maternal age, delivery methods and recorded complication burden.*
@@ -268,17 +268,15 @@ The analysis identified several strong associations across deprivation deciles:
 
 The perfect rank correlations indicate that maternal age 30–39, elective caesarean deliveries and IMD decile follow the same ordering across the ten deprivation groups. They do not indicate identical values or causal relationships.
 
-Importantly, maternal age and delivery methods are also strongly associated with recorded complication burden.
+Importantly, maternal age and delivery methods are also strongly associated with recorded birth and delivery complications.
 
 This makes it difficult to distinguish the individual contributions of deprivation and maternal characteristics using the aggregated data alone.
 
 The correlations describe relationships across ten deprivation groups and should not be interpreted as evidence of individual-level associations or causation.
 
-*Figure 4: Recorded miscarriage and ectopic pregnancy hospital episodes per 1,000 deliveries across deprivation deciles in England, 2024–25. These measures represent ratios rather than conventional incidence rates.*
-
 ### Linear Regression and Model Evaluation
 
-Linear regression was used to investigate the relationship between socioeconomic deprivation, maternal age and recorded maternity complication burden.
+Linear regression was used to investigate the relationship between socioeconomic deprivation, maternal age and recorded maternity complications.
 
 Four separate models were developed, comparing recorded birth and delivery complications against two explanatory variables:
 
@@ -296,7 +294,7 @@ The models were evaluated using regression coefficients, R², p-values and resid
 | Delivery complications | IMD decile | -24.87 | 0.942 | <0.0001 | 2.18 |
 | Delivery complications | Maternal age 30–39 | -876.57 | 0.920 | <0.0001 | 91.22 |
 
-*The maternal-age slopes represent a change across the full 0–1 proportion scale. A 10-percentage-point increase corresponds to approximately 36 fewer recorded birth-complication codes or 88 fewer delivery-complication codes per 1,000.*
+The maternal-age slopes represent a change across the full 0–1 proportion scale. A 10-percentage-point increase corresponds to approximately 36 fewer recorded birth-complication codes or 88 fewer delivery-complication codes per 1,000.
 
 #### Interpretation
 
@@ -344,7 +342,7 @@ The following figures illustrate the observed complication burden across depriva
 
 The analysis identified several consistent associations between socioeconomic deprivation, maternal characteristics and recorded maternity outcomes in England during 2024–25.
 
-Maternal age distributions and delivery methods varied across deprivation deciles, while recorded birth and delivery complication burden generally decreased from the most deprived to the least deprived groups.
+Maternal age distributions and delivery methods varied across deprivation deciles, while recorded birth and delivery complications generally decreased from the most deprived to the least deprived groups.
 
 Spearman correlation and exploratory linear regression supported these observed patterns. However, several methodological limitations must be considered when interpreting the findings.
 
@@ -392,8 +390,6 @@ Because these pregnancy-related episodes are excluded from the delivery denomina
 
 They should not be interpreted as estimates of individual pregnancy risk.
 
-*Figure 7: Linear regression showing recorded delivery-complication codes per 1,000 deliveries across IMD deciles.*
-
 ### Potential Under-Recording of Pregnancy Loss
 
 The Hospital Episode Statistics data used in this analysis may not capture all miscarriages occurring in England.
@@ -406,7 +402,7 @@ Differences in healthcare access, clinical management and hospital recording pra
 
 The observed deprivation gradient therefore reflects recorded hospital activity relative to deliveries, rather than the underlying incidence of miscarriage.
 
-The extent of under-recording, and whether it varies systematically by deprivation, cannot be established from these aggregated data.
+The extent of under-recording, and whether it varies systematically by deprivation, cannot be established from the aggregated data.
 
 ## Conclusion
 
@@ -416,7 +412,7 @@ The analysis identified several patterns across deprivation deciles:
 
 - Maternal age profiles differed substantially, with a higher proportion of maternities aged 30–39 in less deprived groups.
 - Delivery methods varied across deprivation groups, particularly elective and emergency/other caesarean deliveries.
-- Recorded birth and delivery complication burden generally decreased from the most deprived to the least deprived deciles.
+- Recorded birth and delivery complications generally decreased from the most deprived to the least deprived deciles.
 - Recorded miscarriage episodes relative to delivery activity showed a clearer deprivation gradient than ectopic pregnancy episodes.
 
 Spearman correlation and exploratory linear regression provided further evidence of strong associations across the ten aggregated deprivation groups.
