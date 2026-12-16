@@ -83,3 +83,35 @@ The aggregated data cannot establish whether socioeconomic deprivation independe
 ![Delivery methods across deprivation deciles](images/delivery_method_deprivation.png)
 
 *Figure 2: Distribution of delivery methods across deprivation deciles in England, 2024–25. IMD 1 represents the most deprived areas and IMD 10 the least deprived.*
+
+### 3. Recorded Maternity Complications and Deprivation
+
+The analysis examined whether recorded birth and delivery complication burden varied across socioeconomic deprivation deciles.
+
+Complication burden was measured using the number of recorded complication codes per 1,000 births or deliveries, allowing comparisons between deprivation groups with different activity volumes.
+
+Both measures showed a decreasing pattern from the most deprived to the least deprived deciles.
+
+**Birth Complications**
+
+Recorded birth complication codes decreased from approximately 1,036 per 1,000 births in IMD 1 to 933 per 1,000 births in IMD 10.
+
+Spearman's rank correlation coefficient (ρ = -0.976) indicated a strong negative monotonic association between deprivation decile and recorded birth complication burden.
+
+**Delivery Complications**
+
+Recorded delivery complication codes decreased from approximately 3,292 per 1,000 deliveries in IMD 1 to 3,075 per 1,000 deliveries in IMD 10.
+
+Spearman's rank correlation coefficient (ρ = -0.988) similarly indicated a strong negative monotonic association across deprivation deciles.
+
+These findings demonstrate consistent differences in recorded complication burden across deprivation groups.
+
+However, complication codes do not represent individual patients experiencing complications, and multiple codes may be recorded for a single birth or delivery.
+
+Furthermore, the analysis uses aggregated data and does not account for potential confounding factors such as maternal age, clinical complexity or differences in coding practices.
+
+The observed associations should therefore not be interpreted as evidence that socioeconomic deprivation directly causes maternity complications.
+
+![Recorded birth and delivery complication burden by IMD decile](images/recorded_complication_burden.png)
+
+*Figure 3: Recorded birth and delivery complication codes per 1,000 births or deliveries across deprivation deciles in England, 2024–25. Spearman's rank correlation coefficients indicate strong negative associations across the ten aggregated deprivation groups.*
