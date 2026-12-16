@@ -12,7 +12,7 @@ The project combines data engineering, exploratory data analysis, statistical te
 
 The project uses publicly available data from NHS England's NHS Maternity Statistics 2024-25: Hospital Episode Statistics.
 
-## Methodology
+### Methodology
 
 The investigation was conducted using Python in JupyterLab, following a structured data science workflow.
 
