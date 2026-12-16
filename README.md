@@ -1,8 +1,3 @@
----
-layout: default
----
-# UK Maternity Analysis
-## Exploring Deprivation and Maternity Outcomes in England
 ## Project Overview
 
 This project investigates associations between socioeconomic deprivation and selected maternity characteristics and outcomes in England during 2024–25, using publicly available NHS maternity statistics.
