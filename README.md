@@ -8,11 +8,11 @@ Using Python, the analysis explores patterns across deprivation deciles, examini
 
 The project combines data engineering, exploratory data analysis, statistical techniques and visualisation to investigate how maternity characteristics and outcomes vary across socioeconomic groups.
 
-## Data Source
+### Data Source
 
 The project uses publicly available data from NHS England's NHS Maternity Statistics 2024-25: Hospital Episode Statistics.
 
-### Methodology
+## Methodology
 
 The investigation was conducted using Python in JupyterLab, following a structured data science workflow.
 
